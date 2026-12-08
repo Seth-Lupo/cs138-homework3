@@ -1,0 +1,1 @@
+fill in the other two cells of the 2 by 2, mc with a constant step size and q-learning with 1/N, so we can tell whether any difference comes from bootstrapping or from the step size, also save the estimated value of the start state, and add a small pilot over a few constant step sizes, add tests for the updates and a readme, keep the folder clean
